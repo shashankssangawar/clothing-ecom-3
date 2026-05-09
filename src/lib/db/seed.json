@@ -1,0 +1,29 @@
+{
+  "categories": [
+    { "id": "men", "name": "Men's Fashion", "image": "/images/mens_streetwear_1778350463843.png" },
+    { "id": "women", "name": "Women's Collection", "image": "/images/womens_elegant_1778350407894.png" },
+    { "id": "casual", "name": "Casual Wear", "image": "/images/casual_denim_1778350422297.png" },
+    { "id": "formal", "name": "Formal Attire", "image": "/images/formal_suit_1778350436527.png" }
+  ],
+  "products": [
+    { "id": "p1", "name": "Urban Streetwear Hoodie", "categoryId": "men", "price": 4999, "originalPrice": 6999, "image": "/images/mens_streetwear_1778350463843.png", "description": "Oversized comfortable hoodie for modern street style." },
+    { "id": "p2", "name": "Emerald Flowing Dress", "categoryId": "women", "price": 12999, "originalPrice": 15999, "image": "/images/womens_elegant_1778350407894.png", "description": "An elegant, high-fashion dress for special occasions." },
+    { "id": "p3", "name": "Premium Classic Denim Jacket", "categoryId": "casual", "price": 3499, "originalPrice": 4999, "image": "/images/casual_denim_1778350422297.png", "description": "Stylish denim jacket, a timeless wardrobe essential." },
+    { "id": "p4", "name": "Charcoal Tailored Suit", "categoryId": "formal", "price": 18999, "originalPrice": 24999, "image": "/images/formal_suit_1778350436527.png", "description": "Sharp, meticulously tailored formal suit." }
+  ],
+  "variants": [
+    { "id": "v1", "productId": "p1", "size": "M", "color": "Black", "stock": 10, "priceDelta": 0 },
+    { "id": "v2", "productId": "p1", "size": "L", "color": "Black", "stock": 5, "priceDelta": 0 },
+    { "id": "v3", "productId": "p2", "size": "S", "color": "Emerald", "stock": 3, "priceDelta": 0 },
+    { "id": "v4", "productId": "p3", "size": "L", "color": "Blue", "stock": 15, "priceDelta": 0 },
+    { "id": "v5", "productId": "p4", "size": "42", "color": "Charcoal", "stock": 2, "priceDelta": 0 }
+  ],
+  "coupons": [
+    { "code": "WELCOME25", "type": "PERCENTAGE", "value": 25, "minCartValue": 0, "maxDiscount": 2000, "isActive": true },
+    { "code": "SAVE100", "type": "FLAT", "value": 100, "minCartValue": 1000, "maxDiscount": 100, "isActive": true },
+    { "code": "FORMAL5", "type": "PERCENTAGE", "value": 5, "minCartValue": 5000, "maxDiscount": 1000, "isActive": true }
+  ],
+  "banners": [
+    { "id": "b1", "title": "Flat ₹100 OFF", "subtitle": "Use code SAVE100 on orders above ₹1000", "image": "/images/casual_denim_1778350422297.png", "isActive": true }
+  ]
+}
